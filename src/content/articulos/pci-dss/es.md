@@ -10,7 +10,7 @@ lang: "es"
 draft: false
 ---
 
-PCI DSS es el estándar con el que más trabajé en la práctica: mi auditor de seguridad para Windows lo armé tomando como referencia varios de sus requisitos. En este artículo explico a quién le aplica, qué pide y cómo se valida, y al final cuento cómo lo usé en mis proyectos.
+PCI DSS es el estándar con el que más trabajé en la práctica: mi auditor de seguridad para Windows lo armé tomando como referencia varios de sus requisitos. En este artículo explico a quién le aplica, qué pide y cómo se valida, y más abajo cuento cómo lo usé en mis proyectos.
 
 ## Para quién es
 

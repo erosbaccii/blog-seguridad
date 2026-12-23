@@ -10,7 +10,7 @@ lang: "es"
 draft: false
 ---
 
-ISO/IEC 27001 es el estándar internacional de seguridad de la información más conocido, y uno de los marcos que usé como referencia en mi proyecto de Risk Assessment de una fintech ficticia. Acá explico qué pide, cómo se organiza y cómo se llega a la certificación, con una sección al final sobre cómo apliqué parte de su lógica en ese proyecto.
+ISO/IEC 27001 es el estándar internacional de seguridad de la información más conocido, y uno de los marcos que usé como referencia en mi proyecto de Risk Assessment de una fintech ficticia. Acá explico qué pide, cómo se organiza y cómo se llega a la certificación, con una sección más abajo sobre cómo apliqué parte de su lógica en ese proyecto.
 
 ## Para quién es
 

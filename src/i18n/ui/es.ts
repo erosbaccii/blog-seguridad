@@ -175,10 +175,10 @@ export const es = {
       tech: 'Tecnologías: Python, psutil, WMI, pywin32, python-nmap.',
     },
     riskAssessment: {
-      name: 'Risk Assessment – Reporte de riesgos',
+      name: 'Risk Assessment – Reporte de riesgos (NovaPay)',
       stack: 'GRC · 2026',
-      description: 'Creación del ciclo completo de gestión de riesgo en una fintech ficticia: metodología → identificación y valoración de riesgos (inherente y residual) → selección de controles → plan de tratamiento → indicadores (KPI/KRI) → reporte ejecutivo.',
-      tech: 'Marcos: ISO 27001, ISO 27002, PCI DSS.',
+      description: 'Creación del ciclo completo de gestión de riesgo en NovaPay, una fintech ficticia: metodología → identificación y valoración de riesgos (inherente y residual) → selección de controles → plan de tratamiento → indicadores (KPI/KRI) → reporte ejecutivo.',
+      tech: 'Marcos: ISO 27001, ISO 27002, NIST CSF, PCI DSS.',
     },
   },
   about: {
