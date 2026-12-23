@@ -10,11 +10,7 @@ lang: "es"
 draft: false
 ---
 
-## Resumen en 3 líneas
-
-- **ISO/IEC 27002** es la **guía** que explica cómo implementar los 93 controles de seguridad que lista el anexo A de ISO 27001.
-- **No es certificable**: ISO 27001 dice **qué** controles considerar; ISO 27002 explica **cómo** aplicarlos.
-- La versión 2022 agrupa los controles en **cuatro temas**, les agrega **cinco atributos** para clasificarlos y suma **11 controles nuevos**.
+Si ISO 27001 dice qué tiene que existir para gestionar la seguridad, ISO 27002 explica cómo aplicar cada control en la práctica. Es la norma que más sirve cuando hay que bajar un control a tierra, y la que más confusión genera, porque se la suele mezclar con ISO 27001.
 
 ## Para quién es
 
@@ -34,11 +30,11 @@ Es la confusión más común, así que vale la pena dejarlo claro:
 
 | | ISO/IEC 27001 | ISO/IEC 27002 |
 | --- | --- | --- |
-| **Qué es** | Requisitos para un sistema de gestión (SGSI) | Guía de implementación de controles |
-| **Pregunta que responde** | ¿Qué tiene que existir para gestionar la seguridad? | ¿Cómo se aplica cada control? |
-| **¿Se certifica?** | Sí | No |
-| **Controles** | Los lista en el anexo A, en una línea cada uno | Los explica en detalle, con guía de implementación |
-| **Lenguaje** | "La organización **debe**…" (obligatorio para certificar) | "Se **recomienda**…" (orientativo) |
+| Qué es | Requisitos para un sistema de gestión (SGSI) | Guía de implementación de controles |
+| Pregunta que responde | ¿Qué tiene que existir para gestionar la seguridad? | ¿Cómo se aplica cada control? |
+| ¿Se certifica? | Sí | No |
+| Controles | Los lista en el anexo A, en una línea cada uno | Los explica en detalle, con guía de implementación |
+| Lenguaje | "La organización debe…" (obligatorio para certificar) | "Se recomienda…" (orientativo) |
 
 Los dos documentos tienen **los mismos 93 controles, con la misma numeración**. Por eso se usan juntos: el control A.8.13 de ISO 27001 ("Copias de seguridad de la información") es el control 8.13 de ISO 27002, donde está explicado cómo hacerlo.
 
@@ -50,10 +46,10 @@ En la versión 2013 había 14 dominios. En 2022 se reorganizaron en **cuatro tem
 
 | Tema | Cláusula | Cantidad | Ejemplos |
 | --- | --- | --- | --- |
-| **Organizacionales** | 5 | 37 | Políticas, roles, inventario de activos, clasificación de la información, proveedores, incidentes, continuidad |
-| **De personas** | 6 | 8 | Verificación de antecedentes, términos de contratación, concientización, teletrabajo |
-| **Físicos** | 7 | 14 | Perímetros de seguridad, control de entrada, escritorio y pantalla limpios, protección de equipos |
-| **Tecnológicos** | 8 | 34 | Accesos privilegiados, autenticación, malware, vulnerabilidades, backups, logs, redes, cifrado, desarrollo seguro |
+| Organizacionales | 5 | 37 | Políticas, roles, inventario de activos, clasificación de la información, proveedores, incidentes, continuidad |
+| De personas | 6 | 8 | Verificación de antecedentes, términos de contratación, concientización, teletrabajo |
+| Físicos | 7 | 14 | Perímetros de seguridad, control de entrada, escritorio y pantalla limpios, protección de equipos |
+| Tecnológicos | 8 | 34 | Accesos privilegiados, autenticación, malware, vulnerabilidades, backups, logs, redes, cifrado, desarrollo seguro |
 
 ### Cómo es cada control por dentro
 
@@ -74,11 +70,11 @@ La gran novedad de 2022 es que cada control tiene **cinco atributos**. Sirven pa
 
 | Atributo | Qué indica | Valores posibles |
 | --- | --- | --- |
-| **Tipo de control** | Cuándo actúa frente a un incidente | Preventivo, Detectivo, Correctivo |
-| **Propiedades de la información** | Qué protege | Confidencialidad, Integridad, Disponibilidad |
-| **Conceptos de ciberseguridad** | En qué etapa de la ciberseguridad se ubica | Identificar, Proteger, Detectar, Responder, Recuperar |
-| **Capacidades operativas** | Qué área de trabajo lo lleva adelante | 15 capacidades, por ejemplo: gobierno, gestión de activos, gestión de identidades y accesos, continuidad, seguridad de proveedores |
-| **Dominios de seguridad** | En qué gran dominio se ubica | Gobierno y ecosistema, Protección, Defensa, Resiliencia |
+| Tipo de control | Cuándo actúa frente a un incidente | Preventivo, Detectivo, Correctivo |
+| Propiedades de la información | Qué protege | Confidencialidad, Integridad, Disponibilidad |
+| Conceptos de ciberseguridad | En qué etapa de la ciberseguridad se ubica | Identificar, Proteger, Detectar, Responder, Recuperar |
+| Capacidades operativas | Qué área de trabajo lo lleva adelante | 15 capacidades, por ejemplo: gobierno, gestión de activos, gestión de identidades y accesos, continuidad, seguridad de proveedores |
+| Dominios de seguridad | En qué gran dominio se ubica | Gobierno y ecosistema, Protección, Defensa, Resiliencia |
 
 :::tip[Para qué sirven en la práctica]
 Con los atributos podés armar distintas vistas de los mismos controles. Por ejemplo:
@@ -129,6 +125,18 @@ Una pyme detecta este riesgo: *"Un empleado que dejó la empresa conserva su usu
 ISO 27002 no pide que apliques los 93 controles tal cual. Es una guía de referencia: se toma lo que sirve para tus riesgos y se adapta al tamaño y la realidad de la organización.
 :::
 
+## Un ejemplo con mi auditor de Windows
+
+Mi auditor de seguridad para Windows, escrito en Python, revisa configuraciones de un equipo. Muchos de esos chequeos se corresponden con controles de ISO 27002:
+
+- La detección del antivirus y del estado de sus firmas se relaciona con el control **8.7 Protección contra el malware**.
+- La revisión de la política de contraseñas (longitud mínima y vencimiento) y del bloqueo de cuenta por intentos fallidos se relaciona con **5.17 Información de autenticación** y **8.5 Autenticación segura**.
+- La búsqueda de servicios inseguros, como Telnet o FTP, se relaciona con **8.9 Gestión de la configuración**.
+- La verificación del registro de eventos y de agentes de SIEM se relaciona con **8.15 Registros** y **8.16 Actividades de monitoreo**.
+- El chequeo de la sincronización de hora se relaciona con **8.17 Sincronización de relojes**: sin una hora correcta, los registros de distintos equipos no se pueden comparar en una investigación.
+
+La herramienta no reemplaza una auditoría, pero muestra algo importante: un control de la norma se puede traducir en una verificación concreta y repetible, que deja evidencia.
+
 ## Otras normas de la familia
 
 ISO 27002 tiene "hermanas" que la adaptan a contextos específicos. Las más conocidas son:
@@ -136,14 +144,6 @@ ISO 27002 tiene "hermanas" que la adaptan a contextos específicos. Las más con
 - **ISO/IEC 27017:** controles para servicios en la nube.
 - **ISO/IEC 27018:** protección de datos personales en la nube.
 - **ISO/IEC 27701:** extensión para gestionar la privacidad.
-
-## Resumen
-
-- ISO 27002 es la **guía de implementación** de los 93 controles del anexo A de ISO 27001. **No se certifica.**
-- Los controles se organizan en **cuatro temas**: organizacionales, de personas, físicos y tecnológicos.
-- Cada control tiene **cinco atributos** que permiten filtrarlos por tipo, propiedad protegida, concepto de ciberseguridad, capacidad operativa y dominio.
-- La versión 2022 sumó **11 controles nuevos**, como inteligencia de amenazas, nube, prevención de fuga de datos y codificación segura.
-- Se usa para **elegir, implementar y auditar** controles.
 
 ## Fuentes
 

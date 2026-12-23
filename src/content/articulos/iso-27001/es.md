@@ -10,11 +10,7 @@ lang: "es"
 draft: false
 ---
 
-## Resumen en 3 líneas
-
-- **ISO/IEC 27001** es el estándar internacional que define los requisitos para un **SGSI**: un sistema para gestionar la seguridad de la información de forma ordenada y continua.
-- Tiene dos partes: las **cláusulas 4 a 10**, que son obligatorias para certificar, y el **anexo A**, una lista de 93 controles que se eligen según los riesgos.
-- Es **certificable**: un organismo externo audita a la organización y, si cumple, emite un certificado válido por tres años.
+ISO/IEC 27001 es el estándar internacional de seguridad de la información más conocido, y uno de los marcos que usé como referencia en mi proyecto de Risk Assessment de una fintech ficticia. Acá explico qué pide, cómo se organiza y cómo se llega a la certificación, con una sección al final sobre cómo apliqué parte de su lógica en ese proyecto.
 
 ## Para quién es
 
@@ -36,9 +32,9 @@ Un SGSI busca proteger tres propiedades de la información:
 
 | Propiedad | Qué significa | Ejemplo de lo que la rompe |
 | --- | --- | --- |
-| **Confidencialidad** | Que solo acceda quien tiene permiso | Una filtración de la base de clientes |
-| **Integridad** | Que la información sea correcta y no se altere sin permiso | Alguien modifica los precios en el sistema |
-| **Disponibilidad** | Que la información esté accesible cuando se necesita | Un ransomware deja el sistema fuera de servicio |
+| Confidencialidad | Que solo acceda quien tiene permiso | Una filtración de la base de clientes |
+| Integridad | Que la información sea correcta y no se altere sin permiso | Alguien modifica los precios en el sistema |
+| Disponibilidad | Que la información esté accesible cuando se necesita | Un ransomware deja el sistema fuera de servicio |
 
 :::tip[Un sistema de gestión, no un proyecto]
 Un SGSI no se "termina". Es un ciclo que se repite: se planifica, se implementa, se revisa y se mejora. Por eso ISO 27001 pide auditorías internas y revisiones de la dirección periódicas.
@@ -61,13 +57,13 @@ Las cláusulas 0 a 3 son introductorias (alcance, referencias y términos). Las 
 
 | Cláusula | Tema | Qué pide, en simple |
 | --- | --- | --- |
-| **4** | Contexto de la organización | Entender la organización, quiénes son las partes interesadas (clientes, reguladores, empleados) y **definir el alcance** del SGSI |
-| **5** | Liderazgo | Que la **dirección** se comprometa, apruebe la **política de seguridad** y asigne roles y responsabilidades |
-| **6** | Planificación | Definir cómo se **evalúan y tratan los riesgos**, y fijar **objetivos** de seguridad medibles |
-| **7** | Apoyo | Recursos, personas **competentes** y **concientizadas**, comunicación y **documentación** controlada |
-| **8** | Operación | Ejecutar lo planificado: hacer las **evaluaciones de riesgos** y aplicar el **plan de tratamiento** |
-| **9** | Evaluación del desempeño | **Medir**, hacer **auditorías internas** y que la dirección **revise** el sistema |
-| **10** | Mejora | Corregir las **no conformidades** y **mejorar** continuamente |
+| 4 | Contexto de la organización | Entender la organización, quiénes son las partes interesadas (clientes, reguladores, empleados) y definir el alcance del SGSI |
+| 5 | Liderazgo | Que la dirección se comprometa, apruebe la política de seguridad y asigne roles y responsabilidades |
+| 6 | Planificación | Definir cómo se evalúan y tratan los riesgos, y fijar objetivos de seguridad medibles |
+| 7 | Apoyo | Recursos, personas competentes y concientizadas, comunicación y documentación controlada |
+| 8 | Operación | Ejecutar lo planificado: hacer las evaluaciones de riesgos y aplicar el plan de tratamiento |
+| 9 | Evaluación del desempeño | Medir, hacer auditorías internas y que la dirección revise el sistema |
+| 10 | Mejora | Corregir las no conformidades y mejorar continuamente |
 
 :::important[El alcance define todo]
 El **alcance** (cláusula 4) dice qué parte de la organización cubre el SGSI: puede ser toda la empresa o solo un servicio, una sede o un área. Un certificado ISO 27001 vale **solo para el alcance declarado**. Por eso, cuando un proveedor dice "estamos certificados", conviene preguntar: ¿certificados en qué alcance?
@@ -79,10 +75,10 @@ El anexo A lista **93 controles** organizados en **cuatro temas**:
 
 | Tema | Cantidad | Ejemplos |
 | --- | --- | --- |
-| **Organizacionales** (A.5) | 37 | Políticas, gestión de activos, control de accesos, proveedores, gestión de incidentes |
-| **De personas** (A.6) | 8 | Verificación de antecedentes, concientización, teletrabajo, reporte de eventos |
-| **Físicos** (A.7) | 14 | Perímetros, control de entrada, protección de equipos, escritorio limpio |
-| **Tecnológicos** (A.8) | 34 | Gestión de accesos privilegiados, malware, backups, registros (logs), cifrado, desarrollo seguro |
+| Organizacionales (A.5) | 37 | Políticas, gestión de activos, control de accesos, proveedores, gestión de incidentes |
+| De personas (A.6) | 8 | Verificación de antecedentes, concientización, teletrabajo, reporte de eventos |
+| Físicos (A.7) | 14 | Perímetros, control de entrada, protección de equipos, escritorio limpio |
+| Tecnológicos (A.8) | 34 | Gestión de accesos privilegiados, malware, backups, registros (logs), cifrado, desarrollo seguro |
 
 Antes, en la versión 2013, eran 114 controles en 14 dominios. En 2022 se agruparon en 93, y 11 de ellos son nuevos (por ejemplo, inteligencia de amenazas, seguridad en servicios en la nube y prevención de fuga de datos).
 
@@ -135,16 +131,33 @@ La norma pide **información documentada**. Entre los documentos y registros que
 - Los resultados de la **revisión por la dirección**.
 - Las **no conformidades** y las **acciones correctivas**.
 
+## Cómo lo apliqué en un proyecto
+
+En mi proyecto de portafolio **NovaPay** (una fintech ficticia con pasarela de pagos y billetera digital) hice una evaluación de riesgos completa siguiendo la lógica que pide ISO 27001 en sus cláusulas de planificación y operación:
+
+1. **Contexto:** definí el negocio, sus activos críticos (la pasarela de pagos, el portal de clientes, el entorno de datos de tarjetas, la nube y el datacenter propio) y las normas que le aplican.
+2. **Metodología:** usé una matriz de 5 × 5 de probabilidad por impacto, con tres bandas (bajo, medio y alto) y un apetito de riesgo medio: el riesgo residual podía quedar, como máximo, en 12.
+3. **Identificación y valoración:** registré 10 riesgos técnicos, operativos y de cumplimiento, y valoré cada uno dos veces: inherente (sin controles) y residual (con controles).
+4. **Tratamiento:** elegí controles para cada riesgo, armé un plan de tratamiento y definí indicadores KPI y KRI.
+5. **Reporte:** cerré con un reporte ejecutivo pensado para que la dirección tome decisiones.
+
+Dos cosas que me dejó el ejercicio:
+
+- El riesgo más alto, la exposición de datos de tarjetas, bajó de 15 a 10 con controles como cifrado y tokenización, MFA, segregación de funciones y monitoreo de logs. El impacto siguió siendo alto: los controles preventivos bajan la probabilidad, no la gravedad de una filtración.
+- El phishing al personal quedó con un residual de 9, de los más altos. La capacitación lo reduce, pero no lo elimina, y me pareció más honesto reflejarlo así.
+
+Podés ver el proyecto en la sección [Proyectos](/proyectos/).
+
 ## Cómo es la certificación
 
 La certificación la hace un **organismo de certificación** acreditado, que es independiente de la organización. El ciclo dura **tres años**:
 
 | Momento | Auditoría | Qué se revisa |
 | --- | --- | --- |
-| Año 1 | **Etapa 1** | La documentación y si la organización está lista para la auditoría |
-| Año 1 | **Etapa 2** | Que el SGSI esté implementado y funcione en la práctica |
-| Años 2 y 3 | **Auditorías de seguimiento** | Que el sistema se mantenga y los controles sigan funcionando |
-| Año 3 | **Recertificación** | Una nueva auditoría completa para renovar el certificado |
+| Año 1 | Etapa 1 | La documentación y si la organización está lista para la auditoría |
+| Año 1 | Etapa 2 | Que el SGSI esté implementado y funcione en la práctica |
+| Años 2 y 3 | Auditorías de seguimiento | Que el sistema se mantenga y los controles sigan funcionando |
+| Año 3 | Recertificación | Una nueva auditoría completa para renovar el certificado |
 
 Si el auditor encuentra **no conformidades mayores** (por ejemplo, que no se hizo la revisión por la dirección o que no hay evaluación de riesgos), el certificado no se emite hasta que se corrijan. Las **no conformidades menores** se corrigen con un plan de acción.
 

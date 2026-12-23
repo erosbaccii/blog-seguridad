@@ -10,11 +10,9 @@ lang: "es"
 draft: false
 ---
 
-## Resumen en 3 líneas
+El 22 de diciembre de 2026, Diputados aceptó los cambios del Senado al Presupuesto 2027, y con eso se aprobó un nuevo régimen de multas para la Ley 25.326 de Protección de Datos Personales. La multa máxima pasa de $100.000 a unos $20.000 millones, y se va a actualizar todos los años por inflación.
 
-- El 22 de diciembre de 2026, Diputados aceptó los cambios del Senado al Presupuesto 2027. Dentro de esa ley hay un artículo que reemplaza el régimen de multas de la Ley 25.326 de Protección de Datos Personales.
-- La multa máxima pasa de $100.000 a unos $20.000 millones, y se va a actualizar todos los años por inflación.
-- Las obligaciones no cambian. Lo que cambia es el **impacto** de no cumplirlas, y eso obliga a recalcular el riesgo. Este artículo explica cómo hacerlo desde GRC.
+Casi todo lo que se publicó sobre el tema lo explica desde lo legal. En este artículo lo miro desde otro lado: el de GRC y la seguridad de la información. Las obligaciones no cambian, pero sí cambia el impacto de no cumplirlas, y eso obliga a recalcular el riesgo.
 
 ## Para quién es
 
@@ -38,9 +36,9 @@ El recorrido fue así:
 
 | Antes | Ahora |
 |---|---|
-| Multa de $1.000 a $100.000 por infracción | Multa de 5 a 1.000.000 de **unidades móviles** |
+| Multa de $1.000 a $100.000 por infracción | Multa de 5 a 1.000.000 de unidades móviles |
 | Montos fijos desde el año 2000 | Cada unidad móvil arranca en $20.000 → de $100.000 a $20.000 millones |
-| Sin actualización automática | La unidad se actualiza **todos los años** según el IPC del INDEC |
+| Sin actualización automática | La unidad se actualiza todos los años según el IPC del INDEC |
 
 El resto del esquema se mantiene: el organismo de control (la AAIP) puede aplicar **apercibimiento, suspensión, multa, clausura o cancelación** del archivo o banco de datos. Además, quedan a salvo la responsabilidad por daños y perjuicios y las sanciones penales que correspondan.
 
@@ -62,10 +60,10 @@ Supongamos una empresa con 15.000 clientes en su CRM: nombre, DNI, teléfono, em
 
 | Escenario de riesgo | Probabilidad | Impacto antes | Impacto ahora |
 |---|---|---|---|
-| Filtración de la base por un acceso indebido (contraseña robada, sin MFA) | Media | Bajo (multa simbólica) | **Alto** |
-| No responder un pedido de acceso de un cliente | Alta | Muy bajo | **Medio** |
-| Base de datos no inscripta en el Registro Nacional | Alta | Muy bajo | **Medio** |
-| Un proveedor (por ejemplo, el de email marketing) filtra los datos | Media | Bajo | **Alto** |
+| Filtración de la base por un acceso indebido (contraseña robada, sin MFA) | Media | Bajo (multa simbólica) | Alto |
+| No responder un pedido de acceso de un cliente | Alta | Muy bajo | Medio |
+| Base de datos no inscripta en el Registro Nacional | Alta | Muy bajo | Medio |
+| Un proveedor (por ejemplo, el de email marketing) filtra los datos | Media | Bajo | Alto |
 
 El cambio de columna obliga a **revisar decisiones que estaban tomadas**: riesgos que antes se aceptaban ahora tienen que **mitigarse** (con controles) o **transferirse** (por ejemplo, con contratos o un ciberseguro).
 

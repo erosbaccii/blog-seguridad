@@ -10,11 +10,7 @@ lang: "es"
 draft: false
 ---
 
-## Resumen en 3 líneas
-
-- **PCI DSS** es el estándar de seguridad que deben cumplir **todas las organizaciones que guardan, procesan o transmiten datos de tarjetas** de pago.
-- Tiene **12 requisitos** agrupados en **6 objetivos**, y su versión vigente es la **4.0.1**. Desde el 31 de marzo de 2025 todos sus requisitos son obligatorios.
-- No es una ley: es una exigencia **contractual** de las marcas de tarjetas, que se aplica a través de los bancos y procesadores de pago.
+PCI DSS es el estándar con el que más trabajé en la práctica: mi auditor de seguridad para Windows lo armé tomando como referencia varios de sus requisitos. En este artículo explico a quién le aplica, qué pide y cómo se valida, y al final cuento cómo lo usé en mis proyectos.
 
 ## Para quién es
 
@@ -34,8 +30,8 @@ PCI DSS protege los **datos de cuenta**, que se dividen en dos grupos:
 
 | Grupo | Qué incluye | ¿Se puede guardar? |
 | --- | --- | --- |
-| **Datos del titular** | Número de tarjeta (PAN), nombre del titular, fecha de vencimiento, código de servicio | Sí, pero protegidos (el PAN, ilegible: cifrado, truncado o tokenizado) |
-| **Datos sensibles de autenticación** | Datos completos de la banda magnética o el chip, código de seguridad (CVV/CVC), PIN | **No** se pueden guardar después de autorizar el pago |
+| Datos del titular | Número de tarjeta (PAN), nombre del titular, fecha de vencimiento, código de servicio | Sí, pero protegidos (el PAN, ilegible: cifrado, truncado o tokenizado) |
+| Datos sensibles de autenticación | Datos completos de la banda magnética o el chip, código de seguridad (CVV/CVC), PIN | No se pueden guardar después de autorizar el pago |
 
 :::danger[El código de seguridad nunca se guarda]
 El código de 3 o 4 dígitos de la tarjeta (CVV o CVC) **no puede almacenarse** después de la autorización, ni siquiera cifrado. Guardarlo "para la próxima compra" es un incumplimiento grave.
@@ -53,18 +49,18 @@ PCI DSS es un **estándar de la industria**, no una ley. Se vuelve obligatorio p
 
 | Objetivo | Requisito |
 | --- | --- |
-| **1. Construir y mantener redes y sistemas seguros** | **1.** Instalar y mantener controles de seguridad de red |
-| | **2.** Aplicar configuraciones seguras a todos los componentes del sistema |
-| **2. Proteger los datos de cuenta** | **3.** Proteger los datos de cuenta almacenados |
-| | **4.** Proteger los datos del titular con criptografía fuerte cuando se transmiten por redes públicas |
-| **3. Mantener un programa de gestión de vulnerabilidades** | **5.** Proteger todos los sistemas y redes contra el software malicioso |
-| | **6.** Desarrollar y mantener sistemas y software seguros |
-| **4. Implementar medidas fuertes de control de acceso** | **7.** Restringir el acceso a los datos según la necesidad de conocerlos |
-| | **8.** Identificar a los usuarios y autenticar el acceso |
-| | **9.** Restringir el acceso físico a los datos del titular |
-| **5. Monitorear y probar las redes regularmente** | **10.** Registrar y monitorear todo el acceso a los sistemas y a los datos del titular |
-| | **11.** Probar la seguridad de los sistemas y las redes regularmente |
-| **6. Mantener una política de seguridad de la información** | **12.** Respaldar la seguridad de la información con políticas y programas organizacionales |
+| 1. Construir y mantener redes y sistemas seguros | 1. Instalar y mantener controles de seguridad de red |
+| | 2. Aplicar configuraciones seguras a todos los componentes del sistema |
+| 2. Proteger los datos de cuenta | 3. Proteger los datos de cuenta almacenados |
+| | 4. Proteger los datos del titular con criptografía fuerte cuando se transmiten por redes públicas |
+| 3. Mantener un programa de gestión de vulnerabilidades | 5. Proteger todos los sistemas y redes contra el software malicioso |
+| | 6. Desarrollar y mantener sistemas y software seguros |
+| 4. Implementar medidas fuertes de control de acceso | 7. Restringir el acceso a los datos según la necesidad de conocerlos |
+| | 8. Identificar a los usuarios y autenticar el acceso |
+| | 9. Restringir el acceso físico a los datos del titular |
+| 5. Monitorear y probar las redes regularmente | 10. Registrar y monitorear todo el acceso a los sistemas y a los datos del titular |
+| | 11. Probar la seguridad de los sistemas y las redes regularmente |
+| 6. Mantener una política de seguridad de la información | 12. Respaldar la seguridad de la información con políticas y programas organizacionales |
 
 Cada uno de estos 12 requisitos se divide en **muchos subrequisitos** más concretos, con su forma de evaluación.
 
@@ -106,13 +102,28 @@ No todas las organizaciones se validan igual. Las marcas de tarjetas definen **n
 
 | Herramienta | Qué es | Quién la usa en general |
 | --- | --- | --- |
-| **SAQ** (cuestionario de autoevaluación) | Un cuestionario que la propia organización completa. Hay distintos tipos según cómo se procesan los pagos | Comercios con menos transacciones |
-| **ROC** (informe de cumplimiento) | Un informe detallado de una auditoría en el lugar | Comercios y proveedores con muchas transacciones |
-| **QSA** (asesor de seguridad calificado) | Un auditor externo certificado por el PCI SSC, que hace el ROC | Lo contratan las organizaciones que necesitan un ROC |
-| **ASV** (proveedor de escaneo aprobado) | Una empresa aprobada que escanea las vulnerabilidades externas cada trimestre | Las organizaciones con sistemas expuestos a internet en el alcance |
-| **AOC** (declaración de cumplimiento) | El documento que resume y firma el resultado de la evaluación | Todas: es lo que se entrega al banco o a los clientes |
+| SAQ (cuestionario de autoevaluación) | Un cuestionario que la propia organización completa. Hay distintos tipos según cómo se procesan los pagos | Comercios con menos transacciones |
+| ROC (informe de cumplimiento) | Un informe detallado de una auditoría en el lugar | Comercios y proveedores con muchas transacciones |
+| QSA (asesor de seguridad calificado) | Un auditor externo certificado por el PCI SSC, que hace el ROC | Lo contratan las organizaciones que necesitan un ROC |
+| ASV (proveedor de escaneo aprobado) | Una empresa aprobada que escanea las vulnerabilidades externas cada trimestre | Las organizaciones con sistemas expuestos a internet en el alcance |
+| AOC (declaración de cumplimiento) | El documento que resume y firma el resultado de la evaluación | Todas: es lo que se entrega al banco o a los clientes |
 
 El cumplimiento se valida **todos los años**, pero PCI DSS pide que la seguridad se mantenga **todo el tiempo**, no solo el día de la evaluación.
+
+## Cómo lo usé en mis proyectos
+
+**En mi auditor de seguridad para Windows.** La herramienta, escrita en Python, revisa la configuración de un equipo y marca qué cumple y qué no, tomando como referencia requisitos de PCI DSS. Por ejemplo:
+
+- **2.2.2:** cuentas predeterminadas habilitadas, como la de invitado.
+- **2.2.4:** servicios inseguros instalados o en ejecución, como Telnet o FTP.
+- **5.2.1:** que haya un antivirus activo y con las firmas actualizadas.
+- **8.3.6 y 8.3.4:** la longitud mínima de las contraseñas y el bloqueo de la cuenta tras varios intentos fallidos.
+- **8.2.8:** que la pantalla se bloquee sola tras un tiempo de inactividad.
+- **10.2.1 y 10.6.1:** que el registro de eventos funcione y que la hora del equipo esté sincronizada.
+
+Genera un informe en TXT y CSV con la evidencia de cada chequeo. Al correrlo en un equipo personal aparecen varios "no cumple" (por ejemplo, una longitud mínima de contraseña en 0), y eso es justamente lo útil: muestra la distancia entre una configuración por defecto y lo que pide el estándar.
+
+**En mi Risk Assessment de NovaPay.** El riesgo más alto de la fintech ficticia era la exposición de datos de tarjetas en su entorno de datos del titular (CDE). Con controles alineados a PCI DSS, como la tokenización del número de tarjeta, el MFA y el monitoreo de logs, el riesgo bajó de 15 a 10.
 
 ## Cómo se relaciona con otros estándares
 

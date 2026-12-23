@@ -10,15 +10,7 @@ lang: "es"
 draft: false
 ---
 
-## Resumen en 3 líneas
-
-- **GRC** (Gobierno, Riesgo y Cumplimiento) es la forma de organizar tres cosas que en una empresa suelen andar separadas: quién decide, qué puede salir mal y qué reglas hay que cumplir.
-- Para trabajar en GRC hay que tener claras algunas palabras que se confunden mucho: **marco, estándar, normativa y política** no son lo mismo.
-- El corazón de GRC es un ciclo: identificar riesgos, convertirlos en **controles**, juntar **evidencia** y demostrar que se cumple.
-
-## Para quién es
-
-Para quien empieza en seguridad o compliance, para responsables de IT y para dueños de pymes que escuchan hablar de "ISO 27001", "riesgo residual" o "auditoría" y quieren entender de qué se trata. No hace falta saber nada previo.
+GRC es el área a la que me estoy orientando. Cuando empecé a estudiarla, me encontré con muchas palabras que se usan como si fueran sinónimos y no lo son: marco, estándar, normativa, política, control. En este artículo ordeno esos conceptos desde cero y los sigo con un mismo ejemplo de punta a punta, una pyme que vende online, para que se vea cómo encaja cada pieza.
 
 ## Qué es GRC
 
@@ -28,9 +20,9 @@ Dicho más simple: GRC responde tres preguntas.
 
 | Parte | La pregunta que responde | Ejemplos |
 | --- | --- | --- |
-| **Gobierno** | ¿Quién decide, hacia dónde vamos y cómo lo controlamos? | Roles, responsabilidades, políticas, presupuesto, reportes a la dirección |
-| **Riesgo** | ¿Qué puede salir mal y qué vamos a hacer al respecto? | Matriz de riesgos, plan de tratamiento, controles |
-| **Cumplimiento** | ¿Cumplimos lo que tenemos que cumplir, y lo podemos demostrar? | Leyes, contratos, estándares, auditorías, evidencia |
+| Gobierno | ¿Quién decide, hacia dónde vamos y cómo lo controlamos? | Roles, responsabilidades, políticas, presupuesto, reportes a la dirección |
+| Riesgo | ¿Qué puede salir mal y qué vamos a hacer al respecto? | Matriz de riesgos, plan de tratamiento, controles |
+| Cumplimiento | ¿Cumplimos lo que tenemos que cumplir, y lo podemos demostrar? | Leyes, contratos, estándares, auditorías, evidencia |
 
 ### Gobierno
 
@@ -110,11 +102,11 @@ Debajo de las políticas suelen estar los **procedimientos**, que explican **pas
 
 | | ¿Quién la escribe? | ¿Es obligatoria? | ¿Se certifica? | Ejemplo |
 | --- | --- | --- | --- | --- |
-| **Normativa** | El Estado o un regulador | Sí, por ley | No: se controla y se sanciona | Ley 25.326 |
-| **Estándar** | Organismos de estandarización o la industria | Voluntario, salvo contrato o ley | Muchas veces sí | ISO/IEC 27001, PCI DSS |
-| **Marco** | Organismos o asociaciones | Voluntario | En general no | NIST CSF 2.0, ISO 31000 |
-| **Política** | La propia organización | Sí, adentro de la organización | No | Política de contraseñas |
-| **Procedimiento** | La propia organización | Sí, para quien hace la tarea | No | Alta y baja de usuarios |
+| Normativa | El Estado o un regulador | Sí, por ley | No: se controla y se sanciona | Ley 25.326 |
+| Estándar | Organismos de estandarización o la industria | Voluntario, salvo contrato o ley | Muchas veces sí | ISO/IEC 27001, PCI DSS |
+| Marco | Organismos o asociaciones | Voluntario | En general no | NIST CSF 2.0, ISO 31000 |
+| Política | La propia organización | Sí, adentro de la organización | No | Política de contraseñas |
+| Procedimiento | La propia organización | Sí, para quien hace la tarea | No | Alta y baja de usuarios |
 
 ### Cómo se relacionan
 
@@ -171,10 +163,10 @@ En la pyme, 16 es **alto**: hay que actuar ya.
 
 | Opción | Qué significa | Ejemplo en la pyme |
 | --- | --- | --- |
-| **Mitigar** (o reducir) | Aplicar controles para bajar la probabilidad o el impacto | Activar MFA y capacitar contra phishing |
-| **Transferir** (o compartir) | Pasar parte de la consecuencia a un tercero | Contratar un ciberseguro |
-| **Evitar** | Dejar de hacer la actividad que genera el riesgo | Dejar de guardar datos que no se necesitan |
-| **Aceptar** (o retener) | Asumir el riesgo conscientemente, sin hacer más | Aceptar un riesgo bajo que cuesta más tratar que sufrir |
+| Mitigar (o reducir) | Aplicar controles para bajar la probabilidad o el impacto | Activar MFA y capacitar contra phishing |
+| Transferir (o compartir) | Pasar parte de la consecuencia a un tercero | Contratar un ciberseguro |
+| Evitar | Dejar de hacer la actividad que genera el riesgo | Dejar de guardar datos que no se necesitan |
+| Aceptar (o retener) | Asumir el riesgo conscientemente, sin hacer más | Aceptar un riesgo bajo que cuesta más tratar que sufrir |
 
 :::tip[Transferir no es eliminar]
 Un seguro puede cubrir parte del costo de una filtración, pero **no evita que los datos se filtren** ni el daño a la reputación. Por eso transferir casi siempre se combina con mitigar.
@@ -212,9 +204,9 @@ Un **control** es cualquier medida que **modifica un riesgo**: puede ser un proc
 
 | Tipo | Qué hace | Cuándo actúa | Ejemplos |
 | --- | --- | --- | --- |
-| **Preventivo** | Evita que el incidente ocurra | Antes | MFA, firewall, capacitación, cifrado |
-| **Detectivo** | Avisa que algo está pasando o pasó | Durante | Alertas de inicios de sesión raros, monitoreo de logs, antivirus |
-| **Correctivo** | Limita el daño y recupera la normalidad | Después | Restaurar un backup, bloquear una cuenta comprometida, plan de respuesta a incidentes |
+| Preventivo | Evita que el incidente ocurra | Antes | MFA, firewall, capacitación, cifrado |
+| Detectivo | Avisa que algo está pasando o pasó | Durante | Alertas de inicios de sesión raros, monitoreo de logs, antivirus |
+| Correctivo | Limita el daño y recupera la normalidad | Después | Restaurar un backup, bloquear una cuenta comprometida, plan de respuesta a incidentes |
 
 Una regla útil para pensar: los controles **preventivos bajan la probabilidad** y los **correctivos bajan el impacto**.
 
@@ -222,9 +214,9 @@ Una regla útil para pensar: los controles **preventivos bajan la probabilidad**
 
 | Tipo | Qué es | Ejemplos |
 | --- | --- | --- |
-| **Administrativo** | Reglas, procesos y personas | Políticas, procedimientos, capacitaciones, revisión de accesos |
-| **Técnico** (o tecnológico) | Tecnología que aplica la protección | MFA, cifrado, firewall, EDR, backups automáticos |
-| **Físico** | Protección del espacio y los equipos | Cerraduras, cámaras, control de acceso a la sala de servidores |
+| Administrativo | Reglas, procesos y personas | Políticas, procedimientos, capacitaciones, revisión de accesos |
+| Técnico (o tecnológico) | Tecnología que aplica la protección | MFA, cifrado, firewall, EDR, backups automáticos |
+| Físico | Protección del espacio y los equipos | Cerraduras, cámaras, control de acceso a la sala de servidores |
 
 Las dos clasificaciones se combinan: una capacitación es un control **administrativo y preventivo**; una alerta del sistema es **técnica y detectiva**; restaurar un backup siguiendo un procedimiento es **técnico, administrativo y correctivo**.
 
