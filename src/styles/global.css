@@ -191,7 +191,7 @@ a:hover { text-decoration: underline; text-underline-offset: 0.18em; }
 }
 .code-block pre.astro-code {
   margin: 0;
-  padding: 1rem 1.1rem;
+  padding: 2.75rem 1.1rem 1rem; /* arriba, lugar para el lenguaje y el botón Copiar */
   overflow-x: auto;
   font-family: var(--font-mono);
   font-size: 0.88rem;
@@ -220,7 +220,6 @@ a:hover { text-decoration: underline; text-underline-offset: 0.18em; }
   text-transform: uppercase;
   color: var(--color-text-muted);
 }
-.code-block.has-lang pre.astro-code { padding-top: 2.1rem; }
 .copy-btn {
   position: absolute;
   top: 0.35rem;
