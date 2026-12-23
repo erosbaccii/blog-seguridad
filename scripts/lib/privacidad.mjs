@@ -7,6 +7,10 @@ import { inflateRawSync } from 'node:zlib';
 import sharp from 'sharp';
 import { PDFDocument, PDFDict, PDFName, PDFNumber, PDFRawStream, PDFRef } from 'pdf-lib';
 
+// Sin caché: en Windows deja abiertos los archivos (no se pueden borrar los temporales)
+// y podría devolver los metadatos de otra imagen que usó la misma ruta.
+sharp.cache(false);
+
 /* ------------------------------------------------------------------ */
 /* Imágenes                                                            */
 /* ------------------------------------------------------------------ */
