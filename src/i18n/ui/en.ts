@@ -57,7 +57,7 @@ export const en: UI = {
   },
   home: {
     title: 'Home',
-    subtitle: 'Defensive security, anti-phishing awareness and AI',
+    subtitle: 'Governance, Risk and Compliance (GRC) · Defensive security · AI',
     ctaArticles: 'Read articles',
     ctaContact: 'Contact me',
     resourcesTitle: 'Resources and training',
@@ -194,8 +194,8 @@ export const en: UI = {
     ],
     trainingTitle: 'Education',
     trainingItems: [
-      'Information Systems Engineering — UAI (in progress).',
-      'GRC analysis — Udemy.',
+      'Information Systems Engineering — Universidad Abierta Interamericana (2023 – Present).',
+      'GRC Analyst. IT Governance, Risk and Compliance — Udemy (2026).',
       'Complete Ethical Hacking and Cybersecurity Course — Udemy (2024).',
       'Complete Defensive Cybersecurity Course — Udemy (2024).',
       'High school diploma in Communication — Instituto Inmaculada Concepción de Burzaco (2022).',

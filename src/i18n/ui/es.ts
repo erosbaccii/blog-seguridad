@@ -55,7 +55,7 @@ export const es = {
   },
   home: {
     title: 'Inicio',
-    subtitle: 'Seguridad defensiva, concientización anti-phishing e IA',
+    subtitle: 'Gobierno, Riesgo y Cumplimiento (GRC) · Seguridad defensiva · IA',
     ctaArticles: 'Leer artículos',
     ctaContact: 'Contactarme',
     resourcesTitle: 'Recursos y entrenamiento',
@@ -191,8 +191,8 @@ export const es = {
     ],
     trainingTitle: 'Formación',
     trainingItems: [
-      'Ingeniería en Sistemas Informáticos — UAI (en curso).',
-      'Análisis GRC — Udemy.',
+      'Ingeniería en Sistemas Informáticos — Universidad Abierta Interamericana (2023 – Actualidad).',
+      'Analista GRC. Gobernanza de IT, Riesgo y Cumplimiento — Udemy (2026).',
       'Curso Completo de Hacking Ético y Ciberseguridad — Udemy (2024).',
       'Curso Completo de Ciberseguridad Defensiva — Udemy (2024).',
       'Bachiller en Comunicación — Instituto Inmaculada Concepción de Burzaco (2022).',

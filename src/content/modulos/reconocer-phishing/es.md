@@ -2,54 +2,84 @@
 title: Cómo reconocer un correo de phishing
 description: Las señales que delatan un mensaje falso, cómo revisar un enlace sin abrirlo y qué hacer si ya hiciste clic.
 order: 1
-minutes: 12
+minutes: 15
 pubDate: 2026-11-14
+updatedDate: 2026-12-23
 lang: es
 quiz:
-  - question: Te llega un correo de "tu banco" que dice que tu cuenta se bloquea en 24 horas si no confirmás tus datos. ¿Qué hacés?
+  - question: "Te llega un correo de \"tu banco\" que dice que tu cuenta se bloquea en 24 horas si no confirmás tus datos. ¿Qué hacés?"
     options:
-      - Hago clic en el enlace del correo y confirmo los datos rápido, por las dudas.
-      - Respondo el correo preguntando si es real.
-      - No uso el enlace; entro a la app o a la web del banco escribiendo la dirección yo, o llamo al número de la tarjeta.
-      - Lo reenvío a mis contactos para avisarles.
+      - "Hago clic en el enlace del correo y confirmo los datos rápido, por las dudas."
+      - "Respondo el correo preguntando si es real."
+      - "No uso el enlace; entro a la app o a la web del banco escribiendo la dirección yo, o llamo al número de la tarjeta."
+      - "Lo reenvío a mis contactos para avisarles."
     answer: 2
-    explanation: La urgencia es la señal clásica. Verificá siempre por un canal que elegís vos (la app, la web escrita a mano o el teléfono oficial), nunca por el que te da el mensaje. Responder el correo te comunica con quien lo mandó.
-  - question: ¿Cuál es el dominio real de este enlace? https://banco.example.acceso-seguro.test/login
+    explanation: "La urgencia es la señal clásica. Verificá siempre por un canal que elegís vos (la app, la web escrita a mano o el teléfono oficial), nunca por el que te da el mensaje. Responder el correo te comunica con quien lo mandó."
+  - question: "¿Quién es el dueño de este enlace? https://arca.gob.ar.pagos-online.com/deuda"
     options:
-      - banco.example
-      - acceso-seguro.test
-      - login
-      - Es del banco, porque aparece su nombre al principio.
+      - "arca.gob.ar"
+      - "pagos-online.com"
+      - "deuda"
+      - "Es de ARCA, porque su nombre aparece primero."
     answer: 1
-    explanation: El dominio se lee de derecha a izquierda desde la primera barra "/". Lo que manda es lo que está justo antes del final (acceso-seguro.test). Todo lo de la izquierda lo elige quien registró ese dominio, y puede poner el nombre de cualquier marca.
-  - question: Un correo no tiene ninguna falta de ortografía, usa el logo correcto y te saluda por tu nombre. ¿Eso alcanza para confiar?
+    explanation: "El dueño es lo que está justo antes de la primera barra \"/\", mirando el final: pagos-online.com. Quien compró ese dominio puede escribir \"arca.gob.ar\" a la izquierda sin pedirle permiso a nadie."
+  - question: "Te llega un aviso de \"Microsoft\" por un inicio de sesión raro. Al pasar el mouse, el enlace dice https://account.rnicrosoft.com/seguridad. ¿Es de Microsoft?"
     options:
-      - Sí, los correos falsos siempre tienen errores.
-      - No. Los logos se copian, tu nombre puede estar en una filtración y hoy los textos se escriben sin errores con herramientas automáticas.
-      - Sí, si tiene mi nombre es porque me conocen.
+      - "Sí, el dominio es microsoft.com."
+      - "No: dice \"rnicrosoft\" (una r y una n juntas), no \"microsoft\"."
+      - "Sí, porque empieza con \"account\", que es la página de cuentas."
     answer: 1
-    explanation: Un buen diseño no prueba nada. Fijate en lo que te piden (datos, pagos, apurarte) y en el dominio real del remitente y de los enlaces.
-  - question: ¿Cuál de estos pedidos es una señal de alerta fuerte en cualquier mensaje?
+    explanation: "Mirá despacio: la r y la n juntas parecen una m. El dueño es rnicrosoft.com, un dominio distinto que cualquiera pudo registrar. Es uno de los trucos más usados con marcas conocidas."
+  - question: "¿Cuál de estas direcciones es realmente de ARCA?"
     options:
-      - Que te recuerden una reunión que ya tenías agendada.
-      - Que te pidan tu contraseña, un código que te llegó por SMS o los datos completos de la tarjeta.
-      - Que te manden el resumen mensual que pediste.
-    answer: 1
-    explanation: Ningún banco ni servicio serio te pide la contraseña ni los códigos de verificación. Esos códigos son justamente la llave para entrar a tu cuenta.
-  - question: Hiciste clic en un enlace y pusiste tu contraseña del correo en una página falsa. ¿Qué es lo primero que conviene hacer?
-    options:
-      - Nada, si no pasó nada raro todavía.
-      - Borrar el correo para que no quede rastro.
-      - Cambiar esa contraseña desde la web oficial (y en cualquier otro sitio donde la uses), activar la verificación en dos pasos y avisar a soporte o al área de seguridad.
+      - "https://arca-gob-ar.com/clave"
+      - "https://arca.gob.ar.validar-clave.net"
+      - "https://www.arca.gob.ar/clave"
+      - "https://www.arrca.com.ar/clave"
     answer: 2
-    explanation: Cuanto antes cambies la contraseña, menos tiempo tiene quien la robó. Avisar permite revisar si hubo accesos y proteger a otras personas que recibieron lo mismo.
-  - question: Te llega un SMS de una "empresa de envíos" con un enlace para pagar un costo pendiente de tu paquete. ¿Qué es?
+    explanation: "Solo en www.arca.gob.ar el final antes de la primera barra es arca.gob.ar. Las otras usan guiones en vez de puntos, ponen el nombre a la izquierda como decoración o agregan una letra."
+  - question: "Este enlace llegó en un mensaje con una \"oferta\": https://www.mercadolibre.com.ar@ofertas-del-dia.net/producto ¿A qué sitio te lleva?"
     options:
-      - Probablemente smishing, phishing por SMS. Reviso el estado del envío desde la web oficial que escribo yo.
-      - Seguro es real, porque los SMS no se pueden falsificar.
-      - Es real si el monto es chico.
+      - "mercadolibre.com.ar"
+      - "ofertas-del-dia.net"
+      - "No se puede saber."
+    answer: 1
+    explanation: "En una dirección web, todo lo que está antes de un \"@\" se ignora. El navegador te lleva a ofertas-del-dia.net. El nombre de Mercado Libre está ahí solo para engañarte."
+  - question: "Te llega un correo de soporte@microsoft.com.alertas-cuenta.net. ¿De qué dominio es?"
+    options:
+      - "microsoft.com"
+      - "alertas-cuenta.net"
+      - "Es de Microsoft, porque dice \"soporte@microsoft.com\"."
+    answer: 1
+    explanation: "En un correo, el dominio es lo que está después del \"@\", y también hay que mirar el final: alertas-cuenta.net. La parte \"microsoft.com\" la inventó quien lo mandó."
+  - question: "Mantenés apretado un enlace en el celular y ves https://xn--pple-43d.com/login. ¿Qué hacés?"
+    options:
+      - "Entro: es apple.com escrito de otra forma."
+      - "No entro: \"xn--\" indica que el nombre usa letras especiales que pueden imitar a apple.com."
+      - "Entro si la página tiene candado."
+    answer: 1
+    explanation: "Las direcciones que empiezan con \"xn--\" usan letras de otros alfabetos. Algunos navegadores muestran esa dirección como si fuera \"apple.com\", pero es otro dominio. El candado no cambia nada: una página falsa también puede tenerlo."
+  - question: "Un correo no tiene ninguna falta de ortografía, usa el logo correcto y te saluda por tu nombre. ¿Eso alcanza para confiar?"
+    options:
+      - "Sí, los correos falsos siempre tienen errores."
+      - "No. Los logos se copian, tu nombre puede estar en una filtración y hoy los textos se escriben sin errores con herramientas automáticas."
+      - "Sí, si tiene mi nombre es porque me conocen."
+    answer: 1
+    explanation: "Un buen diseño no prueba nada. Fijate en lo que te piden (datos, pagos, apurarte) y en el dominio real del remitente y de los enlaces."
+  - question: "Hiciste clic en un enlace y pusiste tu contraseña del correo en una página falsa. ¿Qué es lo primero que conviene hacer?"
+    options:
+      - "Nada, si no pasó nada raro todavía."
+      - "Borrar el correo para que no quede rastro."
+      - "Cambiar esa contraseña desde la web oficial (y en cualquier otro sitio donde la uses), activar la verificación en dos pasos y avisar a soporte o al área de seguridad."
+    answer: 2
+    explanation: "Cuanto antes cambies la contraseña, menos tiempo tiene quien la robó. Avisar permite revisar si hubo accesos y proteger a otras personas que recibieron lo mismo."
+  - question: "Te llega un SMS de una \"empresa de envíos\" con un enlace para pagar un costo pendiente de tu paquete. ¿Qué es?"
+    options:
+      - "Probablemente smishing, phishing por SMS. Reviso el estado del envío desde la web oficial que escribo yo."
+      - "Seguro es real, porque los SMS no se pueden falsificar."
+      - "Es real si el monto es chico."
     answer: 0
-    explanation: El phishing no es solo por correo. Por SMS, WhatsApp, llamadas o códigos QR se usan los mismos trucos. Un monto chico es justamente lo que hace que no lo pienses dos veces.
+    explanation: "El phishing no es solo por correo. Por SMS, WhatsApp, llamadas o códigos QR se usan los mismos trucos. Un monto chico es justamente lo que hace que no lo pienses dos veces."
 ---
 
 El **phishing** es un engaño para que hagas algo que beneficia a quien ataca: entrar a un enlace, escribir tu contraseña, descargar un archivo o hacer un pago. Casi siempre se hace pasar por alguien en quien ya confiás, como tu banco, una tienda online, un organismo público, una empresa de envíos o tu propio trabajo.
@@ -70,7 +100,9 @@ Ninguna señal sola es una prueba, pero cuantas más aparezcan juntas, más prob
 
 ### El remitente no cierra
 
-El **nombre** que ves ("Banco Ejemplo") lo puede poner cualquiera. Lo que importa es la **dirección** completa, y sobre todo lo que viene después de la arroba. Desconfiá de dominios con letras cambiadas, palabras agregadas ("-seguridad", "-soporte") o de cuentas gratuitas que dicen ser de una empresa.
+El **nombre** que ves ("Banco Ejemplo") lo puede poner cualquiera. Lo que importa es la **dirección** completa, y sobre todo lo que viene después de la arroba. Desconfiá de dominios con letras cambiadas, palabras agregadas ("-seguridad", "-soporte") o de cuentas gratuitas que dicen ser de una empresa. Por ejemplo, ARCA advierte que sus correos llegan desde `@arca.gob.ar`, y que los falsos usan variantes como "arc4" o "arrca", o casillas de Gmail u Outlook.
+
+En un correo, el dominio es lo que está **después** del `@`. En un enlace web pasa algo distinto, que vemos más abajo.
 
 ### Te piden datos, códigos o un pago
 
@@ -90,23 +122,64 @@ Que un mensaje tenga tu nombre, tu DNI o los últimos números de tu tarjeta no 
 
 ## Cómo revisar un enlace sin abrirlo
 
-En la computadora, pasá el mouse por encima del enlace (sin hacer clic) y mirá la dirección que aparece abajo. En el celular, mantené apretado el enlace para ver la dirección sin abrirla.
+El texto de un enlace (lo que ves en azul o en un botón) puede decir cualquier cosa. Lo que importa es **a dónde lleva de verdad**. Revisarlo lleva tres pasos.
 
-Después, leé el **dominio**: la parte entre `https://` y la primera barra `/`. Se lee **de derecha a izquierda**, y lo que manda es lo que está al final.
+### Paso 1: mirá la dirección real sin tocarla
 
-| Dirección | Dominio real | ¿Es del banco? |
-| --- | --- | --- |
-| `https://banco.example/ingresar` | `banco.example` | Sí |
-| `https://www.banco.example/ayuda` | `banco.example` | Sí |
-| `https://banco.example.acceso-seguro.test/login` | `acceso-seguro.test` | No |
-| `https://banco-example-seguridad.test` | `banco-example-seguridad.test` | No |
-| `https://acceso.test/banco.example` | `acceso.test` | No |
+- **En la computadora:** pasá el mouse por encima del enlace, sin hacer clic. La dirección real aparece abajo a la izquierda de la pantalla.
+- **En el celular:** mantené apretado el enlace hasta que aparezca un menú con la dirección. No toques "Abrir".
+
+Si el texto del enlace dice una cosa y la dirección real otra, ya es motivo para no entrar.
+
+### Paso 2: encontrá al dueño del sitio
+
+Toda dirección web tiene un **dueño**: la empresa o persona que la registró. Ese dueño es el **dominio**, y es lo único que te dice de quién es el sitio. Para encontrarlo:
+
+1. Sacale el principio: `https://` o `http://`.
+2. Buscá la **primera barra** `/`. Todo lo que está después es el "camino" adentro del sitio y no te dice de quién es: tapalo.
+3. De lo que te quedó, mirá **el final**. Las últimas partes, separadas por puntos, son el dueño.
+
+Por ejemplo, con una dirección oficial de ARCA:
+
+```
+https://serviciosweb.arca.gob.ar/consultas/deuda
+        └────┬────┘ └────┬────┘└───────┬──────┘
+             │           │             └─ camino: se ignora
+             │           └─ DUEÑO: arca.gob.ar
+             └─ lo elige el dueño
+```
+
+En Argentina muchos dominios terminan en dos partes, como `.com.ar`, `.gob.ar` u `.org.ar`. Por eso el dueño es el nombre más esa terminación: `arca.gob.ar`, `mercadolibre.com.ar`.
+
+:::important[¿Por qué importa el final y no el principio?]
+Porque el dueño de un dominio puede escribir **lo que quiera a la izquierda**. Si alguien compra `pagos-online.com`, puede armar la dirección `arca.gob.ar.pagos-online.com` sin pedirle permiso a nadie. El nombre de ARCA ahí es solo decoración: el sitio es de `pagos-online.com`.
+:::
+
+### Paso 3: compará letra por letra con el oficial
+
+| Lo que ves | Dueño real | ¿Es de ARCA? | El truco |
+| --- | --- | --- | --- |
+| `https://www.arca.gob.ar/ingresar` | `arca.gob.ar` | ✅ Sí | Ninguno |
+| `https://serviciosweb.arca.gob.ar/deuda` | `arca.gob.ar` | ✅ Sí | Lo de la izquierda lo eligió ARCA |
+| `https://arca.gob.ar.pagos-online.com/deuda` | `pagos-online.com` | ❌ No | El nombre de ARCA está a la izquierda, como decoración |
+| `https://pagos-online.com/arca.gob.ar` | `pagos-online.com` | ❌ No | El nombre está en el camino, después de la barra |
+| `https://arca-gob-ar.com/clave` | `arca-gob-ar.com` | ❌ No | Guiones en lugar de puntos |
+| `https://www.arrca.com.ar` | `arrca.com.ar` | ❌ No | Una letra repetida |
 
 :::important
 El candado y el `https://` solo dicen que la conexión está cifrada, **no que el sitio sea de quien dice ser**. Una página falsa también puede tener candado.
 :::
 
-Si el texto del enlace dice una cosa y la dirección real otra, ya es motivo para no entrar.
+### Trucos más difíciles de ver
+
+- **Letras que se parecen.** La `r` y la `n` juntas parecen una `m` (`rnicrosoft.com`), el número `0` parece una `o` y el `1` parece una `l`. Leé despacio, letra por letra.
+- **Letras de otros alfabetos.** Hay letras de otros idiomas, como el ruso, que se ven idénticas a las nuestras. Si en la dirección aparece `xn--`, el nombre usa caracteres especiales: no entres.
+- **Un arroba dentro del enlace.** En una dirección web, todo lo que está antes de un `@` se ignora. En `https://www.arca.gob.ar@mi-turno.net`, el sitio real es `mi-turno.net`.
+- **Enlaces acortados y códigos QR.** Una dirección como `bit.ly/...` o un QR no muestran el destino. Si no podés ver a dónde lleva, no entres: buscá el sitio vos.
+
+:::tip[El atajo más seguro]
+No hace falta descifrar cada enlace. Si tenés la menor duda, no lo toques: escribí vos la dirección oficial en el navegador o entrá desde la app.
+:::
 
 ## No es solo el correo
 
@@ -143,7 +216,17 @@ Nunca le pases a nadie un código de verificación que te llegó por SMS, correo
 ## Resumen
 
 - Urgencia + pedido de datos o pagos = frená y verificá.
-- Mirá el **dominio real** del remitente y de los enlaces, leyéndolo de derecha a izquierda.
+- Buscá al **dueño** de cada enlace: lo que está justo antes de la primera barra `/`, mirando el final. Compará letra por letra con el oficial.
 - El candado no garantiza que el sitio sea legítimo.
 - Verificá siempre por un canal que elijas vos.
 - Si caíste: cambiá la contraseña, activá la verificación en dos pasos y avisá.
+
+## Fuentes
+
+- [ARCA: reportes de phishing](https://www.afip.gob.ar/seguridad/consejos-de-seguridad/phishing/reportes.asp)
+- [Con Vos en la Web (Argentina): phishing](https://www.argentina.gob.ar/justicia/convosenlaweb/situaciones/phishing)
+- [INCIBE: cómo comprobar si un enlace es malicioso](https://www.incibe.es/ciudadania/formacion/recursosdescargables/comprobar-enlace-malicioso)
+- [CISA: Recognize and Report Phishing](https://www.cisa.gov/secure-our-world/recognize-and-report-phishing)
+- [Malwarebytes: cómo comprobar si un enlace es seguro](https://www.malwarebytes.com/es/cybersecurity/basics/how-to-check-if-a-link-is-safe)
+- [SANS Internet Storm Center: One URL, Three Different Tricks](https://isc.sans.edu/diary/33366)
+- [Huntress: What Is Punycode?](https://www.huntress.com/cybersecurity-101/topic/what-is-punycode-cybersecurity-guide)

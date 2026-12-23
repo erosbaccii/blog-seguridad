@@ -2,55 +2,85 @@
 title: How to spot a phishing email
 description: The signs that give away a fake message, how to check a link without opening it, and what to do if you already clicked.
 order: 1
-minutes: 12
+minutes: 15
 pubDate: 2026-11-14
+updatedDate: 2026-12-23
 lang: en
 translationOf: "reconocer-phishing"
 quiz:
-  - question: You get an email from "your bank" saying your account will be locked in 24 hours unless you confirm your details. What do you do?
+  - question: "You get an email from \"your bank\" saying your account will be locked in 24 hours unless you confirm your details. What do you do?"
     options:
-      - Click the link in the email and confirm my details quickly, just in case.
-      - Reply to the email asking whether it is real.
-      - Skip the link; open the bank's app or type its website address myself, or call the number on my card.
-      - Forward it to my contacts to warn them.
+      - "Click the link in the email and confirm my details quickly, just in case."
+      - "Reply to the email asking whether it is real."
+      - "Skip the link; open the bank's app or type its website address myself, or call the number on my card."
+      - "Forward it to my contacts to warn them."
     answer: 2
-    explanation: Urgency is the classic sign. Always verify through a channel you choose (the app, the address typed by hand or the official phone number), never the one the message gives you. Replying to the email puts you in touch with whoever sent it.
-  - question: What is the real domain of this link? https://bank.example.secure-access.test/login
+    explanation: "Urgency is the classic sign. Always verify through a channel you choose (the app, the address typed by hand or the official phone number), never the one the message gives you. Replying to the email puts you in touch with whoever sent it."
+  - question: "Who owns this link? https://arca.gob.ar.pagos-online.com/deuda"
     options:
-      - bank.example
-      - secure-access.test
-      - login
-      - It belongs to the bank, because its name appears first.
+      - "arca.gob.ar"
+      - "pagos-online.com"
+      - "deuda"
+      - "ARCA, because its name comes first."
     answer: 1
-    explanation: Read the domain from right to left, starting at the first slash "/". What counts is the part right before the end (secure-access.test). Everything to the left is chosen by whoever registered that domain, and they can put any brand name there.
-  - question: An email has no spelling mistakes, uses the right logo and greets you by name. Is that enough to trust it?
+    explanation: "The owner is what comes right before the first slash \"/\", looking at the end: pagos-online.com. Whoever bought that domain can write \"arca.gob.ar\" on the left without anyone’s permission."
+  - question: "You get a \"Microsoft\" alert about an unusual sign-in. When you hover over it, the link reads https://account.rnicrosoft.com/seguridad. Is it Microsoft?"
     options:
-      - Yes, fake emails always have mistakes.
-      - No. Logos are easy to copy, your name may be in a data breach, and automated tools now write texts without errors.
-      - Yes, if it has my name they must know me.
+      - "Yes, the domain is microsoft.com."
+      - "No: it says \"rnicrosoft\" (an r and an n together), not \"microsoft\"."
+      - "Yes, because it starts with \"account\", the accounts page."
     answer: 1
-    explanation: A polished design proves nothing. Look at what they ask for (details, payments, hurrying up) and at the real domain of the sender and the links.
-  - question: Which of these requests is a strong warning sign in any message?
+    explanation: "Look closely: an r and an n together look like an m. The owner is rnicrosoft.com, a different domain anyone could register. It is one of the most common tricks with well-known brands."
+  - question: "Which of these addresses really belongs to ARCA, Argentina’s tax agency?"
     options:
-      - A reminder about a meeting you already had scheduled.
-      - A request for your password, a code you received by text message, or your full card details.
-      - The monthly statement you asked for.
-    answer: 1
-    explanation: No bank or legitimate service asks for your password or verification codes. Those codes are exactly the key to get into your account.
-  - question: You clicked a link and typed your email password into a fake page. What should you do first?
-    options:
-      - Nothing, as long as nothing strange has happened yet.
-      - Delete the email so there is no trace.
-      - Change that password on the official website (and on any other site where you use it), turn on two-step verification and tell support or the security team.
+      - "https://arca-gob-ar.com/clave"
+      - "https://arca.gob.ar.validar-clave.net"
+      - "https://www.arca.gob.ar/clave"
+      - "https://www.arrca.com.ar/clave"
     answer: 2
-    explanation: The sooner you change the password, the less time the attacker has. Reporting it lets someone check for logins and protect other people who got the same message.
-  - question: You get a text message from a "delivery company" with a link to pay a pending fee for your package. What is it?
+    explanation: "Only in www.arca.gob.ar is the end before the first slash arca.gob.ar. The others use hyphens instead of dots, put the name on the left as decoration, or add an extra letter."
+  - question: "This link came in a message with a \"deal\": https://www.mercadolibre.com.ar@ofertas-del-dia.net/producto Where does it take you?"
     options:
-      - Probably smishing, phishing by text message. I check the delivery status on the official website, typing the address myself.
-      - It must be real, because text messages cannot be faked.
-      - It is real if the amount is small.
+      - "mercadolibre.com.ar"
+      - "ofertas-del-dia.net"
+      - "There is no way to know."
+    answer: 1
+    explanation: "In a web address, everything before an \"@\" is ignored. The browser takes you to ofertas-del-dia.net. The Mercado Libre name is only there to fool you."
+  - question: "You get an email from soporte@microsoft.com.alertas-cuenta.net. Which domain is it from?"
+    options:
+      - "microsoft.com"
+      - "alertas-cuenta.net"
+      - "Microsoft, because it says \"soporte@microsoft.com\"."
+    answer: 1
+    explanation: "In an email, the domain is what comes after the \"@\", and you also have to look at the end: alertas-cuenta.net. The \"microsoft.com\" part was made up by the sender."
+  - question: "You long-press a link on your phone and see https://xn--pple-43d.com/login. What do you do?"
+    options:
+      - "Open it: it is apple.com written another way."
+      - "Do not open it: \"xn--\" means the name uses special letters that can imitate apple.com."
+      - "Open it if the page has a padlock."
+    answer: 1
+    explanation: "Addresses starting with \"xn--\" use letters from other alphabets. Some browsers show them as if they were \"apple.com\", but it is a different domain. The padlock changes nothing: a fake page can have one too."
+  - question: "An email has no spelling mistakes, uses the right logo and greets you by name. Is that enough to trust it?"
+    options:
+      - "Yes, fake emails always have mistakes."
+      - "No. Logos are easy to copy, your name may be in a data breach, and automated tools now write texts without errors."
+      - "Yes, if it has my name they must know me."
+    answer: 1
+    explanation: "A polished design proves nothing. Look at what they ask for (details, payments, hurrying up) and at the real domain of the sender and the links."
+  - question: "You clicked a link and typed your email password into a fake page. What should you do first?"
+    options:
+      - "Nothing, as long as nothing strange has happened yet."
+      - "Delete the email so there is no trace."
+      - "Change that password on the official website (and on any other site where you use it), turn on two-step verification and tell support or the security team."
+    answer: 2
+    explanation: "The sooner you change the password, the less time the attacker has. Reporting it lets someone check for logins and protect other people who got the same message."
+  - question: "You get a text message from a \"delivery company\" with a link to pay a pending fee for your package. What is it?"
+    options:
+      - "Probably smishing, phishing by text message. I check the delivery status on the official website, typing the address myself."
+      - "It must be real, because text messages cannot be faked."
+      - "It is real if the amount is small."
     answer: 0
-    explanation: Phishing is not only email. Text messages, WhatsApp, phone calls and QR codes use the same tricks. A small amount is exactly what keeps you from thinking twice.
+    explanation: "Phishing is not only email. Text messages, WhatsApp, phone calls and QR codes use the same tricks. A small amount is exactly what keeps you from thinking twice."
 ---
 
 **Phishing** is a trick to get you to do something that benefits the attacker: open a link, type your password, download a file or make a payment. It almost always pretends to come from someone you already trust, such as your bank, an online store, a government agency, a delivery company or your own workplace.
@@ -71,7 +101,9 @@ No single sign is proof, but the more of them show up together, the more likely 
 
 ### The sender does not add up
 
-Anyone can set the **name** you see ("Example Bank"). What matters is the full **address**, especially what comes after the @. Be wary of domains with swapped letters, extra words ("-security", "-support") or free email accounts claiming to be a company.
+Anyone can set the **name** you see ("Example Bank"). What matters is the full **address**, especially what comes after the @. Be wary of domains with swapped letters, extra words ("-security", "-support") or free email accounts claiming to be a company. For example, ARCA, Argentina’s tax agency, warns that its emails come from `@arca.gob.ar`, and that fake ones use variants such as "arc4" or "arrca", or Gmail or Outlook accounts.
+
+In an email, the domain is what comes **after** the `@`. Web links work differently, as we will see below.
 
 ### They ask for details, codes or a payment
 
@@ -91,23 +123,64 @@ A message that includes your name, your ID number or the last digits of your car
 
 ## How to check a link without opening it
 
-On a computer, hover your mouse over the link (without clicking) and look at the address shown at the bottom. On a phone, press and hold the link to see the address without opening it.
+The text of a link (what you see in blue or on a button) can say anything. What matters is **where it really takes you**. Checking it takes three steps.
 
-Then read the **domain**: the part between `https://` and the first slash `/`. Read it **from right to left**; what counts is what comes at the end.
+### Step 1: see the real address without tapping it
 
-| Address | Real domain | Is it the bank? |
-| --- | --- | --- |
-| `https://bank.example/login` | `bank.example` | Yes |
-| `https://www.bank.example/help` | `bank.example` | Yes |
-| `https://bank.example.secure-access.test/login` | `secure-access.test` | No |
-| `https://bank-example-security.test` | `bank-example-security.test` | No |
-| `https://access.test/bank.example` | `access.test` | No |
-
-:::important
-The padlock and `https://` only mean the connection is encrypted, **not that the site belongs to who it claims to be**. A fake page can have a padlock too.
-:::
+- **On a computer:** hover the mouse over the link without clicking. The real address shows up at the bottom left of the screen.
+- **On a phone:** long-press the link until a menu with the address appears. Do not tap "Open".
 
 If the link text says one thing and the real address says another, that is already a reason not to open it.
+
+### Step 2: find the owner of the site
+
+Every web address has an **owner**: the company or person who registered it. That owner is the **domain**, and it is the only thing that tells you whose site it is. To find it:
+
+1. Remove the beginning: `https://` or `http://`.
+2. Find the **first slash** `/`. Everything after it is the "path" inside the site and does not tell you who owns it: cover it up.
+3. Of what is left, look at **the end**. The last parts, separated by dots, are the owner.
+
+For example, with an official address of ARCA (Argentina’s tax agency):
+
+```
+https://serviciosweb.arca.gob.ar/consultas/deuda
+        └────┬────┘ └────┬────┘└───────┬──────┘
+             │           │             └─ path: ignore it
+             │           └─ OWNER: arca.gob.ar
+             └─ chosen by the owner
+```
+
+In Argentina many domains end in two parts, such as `.com.ar`, `.gob.ar` or `.org.ar`. That is why the owner is the name plus that ending: `arca.gob.ar`, `mercadolibre.com.ar`.
+
+:::important[Why does the end matter and not the beginning?]
+Because the owner of a domain can write **anything they want on the left**. If someone buys `pagos-online.com`, they can build the address `arca.gob.ar.pagos-online.com` without anyone’s permission. The ARCA name there is just decoration: the site belongs to `pagos-online.com`.
+:::
+
+### Step 3: compare it letter by letter with the official one
+
+| What you see | Real owner | Is it ARCA? | The trick |
+| --- | --- | --- | --- |
+| `https://www.arca.gob.ar/ingresar` | `arca.gob.ar` | ✅ Yes | None |
+| `https://serviciosweb.arca.gob.ar/deuda` | `arca.gob.ar` | ✅ Yes | ARCA chose what is on the left |
+| `https://arca.gob.ar.pagos-online.com/deuda` | `pagos-online.com` | ❌ No | The ARCA name is on the left, as decoration |
+| `https://pagos-online.com/arca.gob.ar` | `pagos-online.com` | ❌ No | The name is in the path, after the slash |
+| `https://arca-gob-ar.com/clave` | `arca-gob-ar.com` | ❌ No | Hyphens instead of dots |
+| `https://www.arrca.com.ar` | `arrca.com.ar` | ❌ No | A repeated letter |
+
+:::important
+The padlock and `https://` only mean the connection is encrypted, **not that the site is who it claims to be**. A fake page can have a padlock too.
+:::
+
+### Harder tricks to spot
+
+- **Letters that look alike.** An `r` and an `n` together look like an `m` (`rnicrosoft.com`), the number `0` looks like an `o` and `1` looks like an `l`. Read slowly, letter by letter.
+- **Letters from other alphabets.** Some letters from other languages, such as Russian, look identical to ours. If the address contains `xn--`, the name uses special characters: do not open it.
+- **An @ inside the link.** In a web address, everything before an `@` is ignored. In `https://www.arca.gob.ar@mi-turno.net`, the real site is `mi-turno.net`.
+- **Short links and QR codes.** An address like `bit.ly/...` or a QR code does not show the destination. If you cannot see where it goes, do not open it: look up the site yourself.
+
+:::tip[The safest shortcut]
+You do not have to decode every link. If you have the slightest doubt, do not touch it: type the official address into the browser yourself or use the app.
+:::
 
 ## It is not only email
 
@@ -144,7 +217,17 @@ Never give anyone a verification code you received by text message, email or app
 ## Summary
 
 - Urgency + a request for details or payments = stop and verify.
-- Check the **real domain** of the sender and the links, reading it from right to left.
+- Find the **owner** of every link: what comes right before the first slash `/`, looking at the end. Compare it letter by letter with the official one.
 - A padlock does not guarantee the site is legitimate.
 - Always verify through a channel you choose.
 - If you fell for it: change the password, turn on two-step verification and speak up.
+
+## Sources
+
+- [ARCA: phishing reports (Spanish)](https://www.afip.gob.ar/seguridad/consejos-de-seguridad/phishing/reportes.asp)
+- [Con Vos en la Web (Argentina): phishing (Spanish)](https://www.argentina.gob.ar/justicia/convosenlaweb/situaciones/phishing)
+- [INCIBE: how to check whether a link is malicious (Spanish)](https://www.incibe.es/ciudadania/formacion/recursosdescargables/comprobar-enlace-malicioso)
+- [CISA: Recognize and Report Phishing](https://www.cisa.gov/secure-our-world/recognize-and-report-phishing)
+- [Malwarebytes: how to check if a link is safe](https://www.malwarebytes.com/cybersecurity/basics/how-to-check-if-a-link-is-safe)
+- [SANS Internet Storm Center: One URL, Three Different Tricks](https://isc.sans.edu/diary/33366)
+- [Huntress: What Is Punycode?](https://www.huntress.com/cybersecurity-101/topic/what-is-punycode-cybersecurity-guide)

@@ -30,7 +30,19 @@ const CON_DIST = args.includes('--dist');
 const IMAGENES = ['.jpg', '.jpeg', '.png', '.webp', '.gif', '.avif', '.tif', '.tiff', '.bmp', '.heic'];
 const OFFICE = ['.docx', '.doc', '.odt', '.rtf', '.xlsx', '.xls', '.pptx', '.ppt', '.pages', '.key'];
 const TEXTO = ['.md', '.mdx', '.astro', '.ts', '.tsx', '.js', '.mjs', '.cjs', '.json', '.css', '.scss', '.html', '.xml', '.txt', '.svg', '.yml', '.yaml', '.toml', '.sh', ''];
-const EMAILS_PERMITIDOS = [/@users\.noreply\.github\.com$/i, /@(example|ejemplo)\.(com|org|net)$/i, /^noreply@/i];
+// Direcciones falsas que el módulo de phishing usa como ejemplo (coincidencia exacta, no son de nadie)
+const EJEMPLOS_PHISHING = [
+  'www.mercadolibre.com.ar@ofertas-del-dia.net',
+  'www.arca.gob.ar@mi-turno.net',
+  'soporte@microsoft.com.alertas-cuenta.net',
+  'soporte@microsoft.com',
+];
+const EMAILS_PERMITIDOS = [
+  /@users\.noreply\.github\.com$/i,
+  /@(example|ejemplo)\.(com|org|net)$/i,
+  /^noreply@/i,
+  ...EJEMPLOS_PHISHING,
+];
 const IGNORAR_LINEA = 'privacidad-ignorar-linea';
 const SIEMPRE_EXCLUIR = /(^|\/)(node_modules|dist|\.astro|\.git)\//;
 
