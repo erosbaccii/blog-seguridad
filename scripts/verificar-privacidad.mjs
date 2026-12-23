@@ -33,7 +33,7 @@ const TEXTO = ['.md', '.mdx', '.astro', '.ts', '.tsx', '.js', '.mjs', '.cjs', '.
 // Direcciones falsas que el módulo de phishing usa como ejemplo (coincidencia exacta, no son de nadie)
 const EJEMPLOS_PHISHING = [
   'www.mercadolibre.com.ar@ofertas-del-dia.net',
-  'www.arca.gob.ar@mi-turno.net',
+  'www.arca.gob.ar@mi-turno.example',
   'soporte@microsoft.com.alertas-cuenta.net',
   'soporte@microsoft.com',
 ];

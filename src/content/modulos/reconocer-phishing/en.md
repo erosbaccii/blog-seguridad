@@ -16,14 +16,14 @@ quiz:
       - "Forward it to my contacts to warn them."
     answer: 2
     explanation: "Urgency is the classic sign. Always verify through a channel you choose (the app, the address typed by hand or the official phone number), never the one the message gives you. Replying to the email puts you in touch with whoever sent it."
-  - question: "Who owns this link? https://arca.gob.ar.pagos-online.com/deuda"
+  - question: "Who owns this link? https://arca.gob.ar.pagos-online.example/deuda"
     options:
       - "arca.gob.ar"
-      - "pagos-online.com"
+      - "pagos-online.example"
       - "deuda"
       - "ARCA, because its name comes first."
     answer: 1
-    explanation: "The owner is what comes right before the first slash \"/\", looking at the end: pagos-online.com. Whoever bought that domain can write \"arca.gob.ar\" on the left without anyone’s permission."
+    explanation: "The owner is what comes right before the first slash \"/\", looking at the end: pagos-online.example. Whoever bought that domain can write \"arca.gob.ar\" on the left without anyone’s permission."
   - question: "You get a \"Microsoft\" alert about an unusual sign-in. When you hover over it, the link reads https://account.rnicrosoft.com/seguridad. Is it Microsoft?"
     options:
       - "Yes, the domain is microsoft.com."
@@ -144,16 +144,16 @@ For example, with an official address of ARCA (Argentina’s tax agency):
 
 ```
 https://serviciosweb.arca.gob.ar/consultas/deuda
-        └────┬────┘ └────┬────┘└───────┬──────┘
-             │           │             └─ path: ignore it
-             │           └─ OWNER: arca.gob.ar
-             └─ chosen by the owner
+        └─────┬────┘ └────┬────┘└───────┬──────┘
+              │           │             └─ path: ignore it
+              │           └─ OWNER: arca.gob.ar
+              └─ chosen by the owner
 ```
 
 In Argentina many domains end in two parts, such as `.com.ar`, `.gob.ar` or `.org.ar`. That is why the owner is the name plus that ending: `arca.gob.ar`, `mercadolibre.com.ar`.
 
 :::important[Why does the end matter and not the beginning?]
-Because the owner of a domain can write **anything they want on the left**. If someone buys `pagos-online.com`, they can build the address `arca.gob.ar.pagos-online.com` without anyone’s permission. The ARCA name there is just decoration: the site belongs to `pagos-online.com`.
+Because the owner of a domain can write **anything they want on the left**. If someone buys `pagos-online.example`, they can build the address `arca.gob.ar.pagos-online.example` without anyone’s permission. The ARCA name there is just decoration: the site belongs to `pagos-online.example`.
 :::
 
 ### Step 3: compare it letter by letter with the official one
@@ -162,8 +162,8 @@ Because the owner of a domain can write **anything they want on the left**. If s
 | --- | --- | --- | --- |
 | `https://www.arca.gob.ar/ingresar` | `arca.gob.ar` | ✅ Yes | None |
 | `https://serviciosweb.arca.gob.ar/deuda` | `arca.gob.ar` | ✅ Yes | ARCA chose what is on the left |
-| `https://arca.gob.ar.pagos-online.com/deuda` | `pagos-online.com` | ❌ No | The ARCA name is on the left, as decoration |
-| `https://pagos-online.com/arca.gob.ar` | `pagos-online.com` | ❌ No | The name is in the path, after the slash |
+| `https://arca.gob.ar.pagos-online.example/deuda` | `pagos-online.example` | ❌ No | The ARCA name is on the left, as decoration |
+| `https://pagos-online.example/arca.gob.ar` | `pagos-online.example` | ❌ No | The name is in the path, after the slash |
 | `https://arca-gob-ar.com/clave` | `arca-gob-ar.com` | ❌ No | Hyphens instead of dots |
 | `https://www.arrca.com.ar` | `arrca.com.ar` | ❌ No | A repeated letter |
 
@@ -175,7 +175,7 @@ The padlock and `https://` only mean the connection is encrypted, **not that the
 
 - **Letters that look alike.** An `r` and an `n` together look like an `m` (`rnicrosoft.com`), the number `0` looks like an `o` and `1` looks like an `l`. Read slowly, letter by letter.
 - **Letters from other alphabets.** Some letters from other languages, such as Russian, look identical to ours. If the address contains `xn--`, the name uses special characters: do not open it.
-- **An @ inside the link.** In a web address, everything before an `@` is ignored. In `https://www.arca.gob.ar@mi-turno.net`, the real site is `mi-turno.net`.
+- **An @ inside the link.** In a web address, everything before an `@` is ignored. In `https://www.arca.gob.ar@mi-turno.example`, the real site is `mi-turno.example`.
 - **Short links and QR codes.** An address like `bit.ly/...` or a QR code does not show the destination. If you cannot see where it goes, do not open it: look up the site yourself.
 
 :::tip[The safest shortcut]

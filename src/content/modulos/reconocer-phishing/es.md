@@ -15,14 +15,14 @@ quiz:
       - "Lo reenvío a mis contactos para avisarles."
     answer: 2
     explanation: "La urgencia es la señal clásica. Verificá siempre por un canal que elegís vos (la app, la web escrita a mano o el teléfono oficial), nunca por el que te da el mensaje. Responder el correo te comunica con quien lo mandó."
-  - question: "¿Quién es el dueño de este enlace? https://arca.gob.ar.pagos-online.com/deuda"
+  - question: "¿Quién es el dueño de este enlace? https://arca.gob.ar.pagos-online.example/deuda"
     options:
       - "arca.gob.ar"
-      - "pagos-online.com"
+      - "pagos-online.example"
       - "deuda"
       - "Es de ARCA, porque su nombre aparece primero."
     answer: 1
-    explanation: "El dueño es lo que está justo antes de la primera barra \"/\", mirando el final: pagos-online.com. Quien compró ese dominio puede escribir \"arca.gob.ar\" a la izquierda sin pedirle permiso a nadie."
+    explanation: "El dueño es lo que está justo antes de la primera barra \"/\", mirando el final: pagos-online.example. Quien compró ese dominio puede escribir \"arca.gob.ar\" a la izquierda sin pedirle permiso a nadie."
   - question: "Te llega un aviso de \"Microsoft\" por un inicio de sesión raro. Al pasar el mouse, el enlace dice https://account.rnicrosoft.com/seguridad. ¿Es de Microsoft?"
     options:
       - "Sí, el dominio es microsoft.com."
@@ -143,16 +143,16 @@ Por ejemplo, con una dirección oficial de ARCA:
 
 ```
 https://serviciosweb.arca.gob.ar/consultas/deuda
-        └────┬────┘ └────┬────┘└───────┬──────┘
-             │           │             └─ camino: se ignora
-             │           └─ DUEÑO: arca.gob.ar
-             └─ lo elige el dueño
+        └─────┬────┘ └────┬────┘└───────┬──────┘
+              │           │             └─ camino: se ignora
+              │           └─ DUEÑO: arca.gob.ar
+              └─ lo elige el dueño
 ```
 
 En Argentina muchos dominios terminan en dos partes, como `.com.ar`, `.gob.ar` u `.org.ar`. Por eso el dueño es el nombre más esa terminación: `arca.gob.ar`, `mercadolibre.com.ar`.
 
 :::important[¿Por qué importa el final y no el principio?]
-Porque el dueño de un dominio puede escribir **lo que quiera a la izquierda**. Si alguien compra `pagos-online.com`, puede armar la dirección `arca.gob.ar.pagos-online.com` sin pedirle permiso a nadie. El nombre de ARCA ahí es solo decoración: el sitio es de `pagos-online.com`.
+Porque el dueño de un dominio puede escribir **lo que quiera a la izquierda**. Si alguien compra `pagos-online.example`, puede armar la dirección `arca.gob.ar.pagos-online.example` sin pedirle permiso a nadie. El nombre de ARCA ahí es solo decoración: el sitio es de `pagos-online.example`.
 :::
 
 ### Paso 3: compará letra por letra con el oficial
@@ -161,8 +161,8 @@ Porque el dueño de un dominio puede escribir **lo que quiera a la izquierda**. 
 | --- | --- | --- | --- |
 | `https://www.arca.gob.ar/ingresar` | `arca.gob.ar` | ✅ Sí | Ninguno |
 | `https://serviciosweb.arca.gob.ar/deuda` | `arca.gob.ar` | ✅ Sí | Lo de la izquierda lo eligió ARCA |
-| `https://arca.gob.ar.pagos-online.com/deuda` | `pagos-online.com` | ❌ No | El nombre de ARCA está a la izquierda, como decoración |
-| `https://pagos-online.com/arca.gob.ar` | `pagos-online.com` | ❌ No | El nombre está en el camino, después de la barra |
+| `https://arca.gob.ar.pagos-online.example/deuda` | `pagos-online.example` | ❌ No | El nombre de ARCA está a la izquierda, como decoración |
+| `https://pagos-online.example/arca.gob.ar` | `pagos-online.example` | ❌ No | El nombre está en el camino, después de la barra |
 | `https://arca-gob-ar.com/clave` | `arca-gob-ar.com` | ❌ No | Guiones en lugar de puntos |
 | `https://www.arrca.com.ar` | `arrca.com.ar` | ❌ No | Una letra repetida |
 
@@ -174,7 +174,7 @@ El candado y el `https://` solo dicen que la conexión está cifrada, **no que e
 
 - **Letras que se parecen.** La `r` y la `n` juntas parecen una `m` (`rnicrosoft.com`), el número `0` parece una `o` y el `1` parece una `l`. Leé despacio, letra por letra.
 - **Letras de otros alfabetos.** Hay letras de otros idiomas, como el ruso, que se ven idénticas a las nuestras. Si en la dirección aparece `xn--`, el nombre usa caracteres especiales: no entres.
-- **Un arroba dentro del enlace.** En una dirección web, todo lo que está antes de un `@` se ignora. En `https://www.arca.gob.ar@mi-turno.net`, el sitio real es `mi-turno.net`.
+- **Un arroba dentro del enlace.** En una dirección web, todo lo que está antes de un `@` se ignora. En `https://www.arca.gob.ar@mi-turno.example`, el sitio real es `mi-turno.example`.
 - **Enlaces acortados y códigos QR.** Una dirección como `bit.ly/...` o un QR no muestran el destino. Si no podés ver a dónde lleva, no entres: buscá el sitio vos.
 
 :::tip[El atajo más seguro]
