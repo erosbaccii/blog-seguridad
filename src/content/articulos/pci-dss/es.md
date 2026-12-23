@@ -98,7 +98,7 @@ Algunos de los cambios más importantes:
 - **Análisis de riesgos específicos** para justificar ciertas frecuencias, como cada cuánto hacer una tarea.
 - **Enfoque personalizado:** además del enfoque tradicional (cumplir el requisito tal como está escrito), las organizaciones maduras pueden cumplir el **objetivo** de un requisito con un control propio, siempre que demuestren que funciona.
 
-El PCI SSC ya empezó a trabajar en la próxima versión del estándar, con una consulta pública abierta a mediados de 2026.
+El PCI SSC ya empezó a trabajar en la próxima versión del estándar: entre el 3 de junio y el 20 de julio de 2026 abrió una consulta (*request for comments*) sobre la versión 4.0.1 para recibir opiniones de la industria.
 
 ## Cómo se valida el cumplimiento
 
@@ -141,5 +141,6 @@ El cumplimiento se valida **todos los años**, pero PCI DSS pide que la segurida
 - [PCI Security Standards Council: PCI DSS v4.0.1 publicado](https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1)
 - [PCI Security Standards Council: los requisitos con fecha futura de PCI DSS v4.x](https://blog.pcisecuritystandards.org/now-is-the-time-for-organizations-to-adopt-the-future-dated-requirements-of-pci-dss-v4-x)
 - [PCI Security Standards Council: guía de los requisitos de comercio electrónico vigentes desde marzo de 2025](https://blog.pcisecuritystandards.org/coffee-with-the-council-podcast-guidance-for-pci-dss-e-commerce-requirements-effective-after-31-march-2025)
+- [PCI Security Standards Council: consulta (RFC) sobre PCI DSS v4.0.1, junio de 2026](https://blog.pcisecuritystandards.org/request-for-comments-pci-data-security-standard-pci-dss-v4.0.1)
 - [SecurityMetrics: guía de los nuevos requisitos de PCI DSS 4.0.1](https://www.securitymetrics.com/blog/a-guide-to-new-requirements-in-pci-dss-4-0-1)
 - [SecureTrust: los requisitos de PCI DSS 4.0.1](https://www.securetrust.com/blog/pci-4-0-requirements)

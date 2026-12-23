@@ -150,5 +150,4 @@ ISO 27002 tiene "hermanas" que la adaptan a contextos específicos. Las más con
 - [ISO: ISO/IEC 27002:2022 Information security controls](https://www.iso.org/standard/75652.html)
 - [Cloud Security Alliance: ISO/IEC 27002:2022, entendiendo la actualización](https://cloudsecurityalliance.org/blog/2022/02/23/iso-iec-27002-2022-understanding-the-update)
 - [EY: qué significa la actualización de ISO 27002:2022](https://www.ey.com/en_be/technical/financial-services/financial-services-alerts/what-does-the-updated-iso-27002-2022-mean-for-you)
-- [Advisera: los nuevos controles de ISO 27002:2022](https://info.advisera.com/hubfs/27001Academy/27001Academy_FreeDownloads/Overview_of_New_Security_Controls_in_ISO_27002_EN.pdf)
 - [BSI: qué cambió en ISO/IEC 27001:2022 (infografía)](https://www.bsigroup.com/globalassets/localfiles/pl-pl/ISO%2027001/bsi-isoiec-27001-changes-infographic.pdf)
