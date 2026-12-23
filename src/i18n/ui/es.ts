@@ -4,10 +4,10 @@ export const es = {
     htmlLang: 'es',
     dateLocale: 'es-AR',
     ogLocale: 'es_AR',
-    ogImageAlt: 'Eros Baccigalupi: seguridad defensiva, concientización anti-phishing e IA',
+    ogImageAlt: 'Eros Baccigalupi: Gobierno, Riesgo y Cumplimiento (GRC), seguridad defensiva e IA',
     siteName: 'Eros Baccigalupi',
     siteDescription:
-      'Blog de seguridad defensiva, concientización anti-phishing e IA. Artículos, guías y entrenamiento para personas, pymes y equipos técnicos.',
+      'Blog de Gobierno, Riesgo y Cumplimiento (GRC), seguridad defensiva e IA. Artículos, guías y entrenamiento para personas, pymes y equipos técnicos.',
   },
   a11y: {
     skipToContent: 'Saltar al contenido',

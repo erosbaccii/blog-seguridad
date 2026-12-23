@@ -15,8 +15,8 @@ const mezcla = (a, b, p) =>
 const fondo2 = mezcla(c['l-accent'], c['d-bg'], 0.28);
 
 const textos = {
-  es: { sub: 'Seguridad defensiva, concientización', sub2: 'anti-phishing e IA', tag: 'Artículos · Guías · Entrenamiento' },
-  en: { sub: 'Defensive security, anti-phishing', sub2: 'awareness and AI', tag: 'Articles · Guides · Training' },
+  es: { sub: 'Gobierno, Riesgo y Cumplimiento (GRC)', sub2: 'Seguridad defensiva · IA', tag: 'Artículos · Guías · Entrenamiento' },
+  en: { sub: 'Governance, Risk and Compliance (GRC)', sub2: 'Defensive security · AI', tag: 'Articles · Guides · Training' },
 };
 const fuente = "'IBM Plex Sans', 'Segoe UI', Arial, sans-serif";
 const mono = "'JetBrains Mono', Consolas, 'Courier New', monospace";
@@ -70,8 +70,8 @@ function svg(lang) {
   <rect x="72" y="88" width="64" height="64" rx="14" fill="${c['l-accent']}"/>
   <text x="104" y="130" text-anchor="middle" font-family="${mono}" font-weight="700" font-size="26" fill="${c['l-surface']}">EB</text>
   <text x="80" y="290" font-family="${fuente}" font-weight="700" font-size="72" fill="${c['d-text']}">Eros Baccigalupi</text>
-  <text x="80" y="356" font-family="${fuente}" font-size="34" fill="${c['d-text-muted']}">${t.sub}</text>
-  <text x="80" y="400" font-family="${fuente}" font-size="34" fill="${c['d-text-muted']}">${t.sub2}</text>
+  <text x="80" y="356" font-family="${fuente}" font-size="31" fill="${c['d-text-muted']}">${t.sub}</text>
+  <text x="80" y="400" font-family="${fuente}" font-size="31" fill="${c['d-text-muted']}">${t.sub2}</text>
   <rect x="80" y="470" width="4" height="40" fill="${c['d-accent-2']}"/>
   <text x="100" y="498" font-family="${mono}" font-size="22" fill="${c['d-accent']}">${t.tag}</text>
 </svg>`;

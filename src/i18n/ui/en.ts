@@ -6,10 +6,10 @@ export const en: UI = {
     htmlLang: 'en',
     dateLocale: 'en-US',
     ogLocale: 'en_US',
-    ogImageAlt: 'Eros Baccigalupi: defensive security, anti-phishing awareness and AI',
+    ogImageAlt: 'Eros Baccigalupi: Governance, Risk and Compliance (GRC), defensive security and AI',
     siteName: 'Eros Baccigalupi',
     siteDescription:
-      'Blog on defensive security, anti-phishing awareness and AI. Articles, guides and training for individuals, small businesses and technical teams.',
+      'Blog on Governance, Risk and Compliance (GRC), defensive security and AI. Articles, guides and training for individuals, small businesses and technical teams.',
   },
   a11y: {
     skipToContent: 'Skip to content',
