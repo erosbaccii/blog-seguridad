@@ -2,7 +2,7 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
-export const CATEGORIAS = ['blue-team', 'casos-reales', 'que-hacer-si', 'ia-seguridad', 'tesis'] as const;
+export const CATEGORIAS = ['seguridad-defensiva', 'grc', 'casos-reales', 'que-hacer-si', 'ia-seguridad', 'tesis'] as const;
 export const NIVELES = ['basico', 'intermedio'] as const;
 export const PUBLICOS = ['personas', 'empresas', 'tecnicos'] as const;
 

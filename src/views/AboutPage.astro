@@ -2,6 +2,8 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { useTranslations, localizedPath, otherLang, type Lang } from '../i18n';
 import { SITE } from '../config/site';
+import { Image } from 'astro:assets';
+import fotoPerfil from '../assets/eros-perfil.webp';
 
 interface Props {
   lang: Lang;
@@ -12,9 +14,7 @@ const t = useTranslations(lang);
 
 <BaseLayout lang={lang} title={t.about.title} translationUrl={localizedPath(otherLang(lang), 'about')}>
   <section class="container page-head about">
-    <div class="photo" role="img" aria-label={t.about.photoTodo}>
-      <span class="todo">{t.about.photoTodo}</span>
-    </div>
+    <Image class="photo" src={fotoPerfil} alt={t.about.photoAlt} width={320} height={320} loading="eager" />
     <div>
       <h1>{t.about.title}</h1>
       {t.about.paragraphs.map((p) => <p>{p}</p>)}
@@ -26,7 +26,6 @@ const t = useTranslations(lang);
     <ul>
       {t.about.trainingItems.map((i) => <li>{i}</li>)}
     </ul>
-    <p><span class="todo">{t.about.trainingTodo}</span></p>
   </section>
 
   <section class="container section narrow" id="contacto" aria-labelledby="contacto-titulo">
@@ -48,13 +47,10 @@ const t = useTranslations(lang);
   @media (min-width: 48rem) { .about { grid-template-columns: 12rem 1fr; align-items: start; } }
   .photo {
     width: 10rem;
-    aspect-ratio: 1;
+    height: 10rem;
+    object-fit: cover;
     border-radius: 50%;
-    display: grid;
-    place-items: center;
-    text-align: center;
-    padding: 1rem;
-    border: 2px dashed var(--color-border);
+    border: 3px solid var(--color-accent);
     background: var(--color-surface);
   }
   .narrow { max-width: 56rem; }

@@ -10,7 +10,7 @@ const { lang } = Astro.props;
 const t = useTranslations(lang);
 const proyectos = [
   { ...t.projects.windowsAuditor, url: SITE.projects.windowsAuditor },
-  { ...t.projects.tprm, url: SITE.projects.tprm },
+  { ...t.projects.riskAssessment, url: SITE.projects.riskAssessment },
 ];
 ---
 
@@ -27,13 +27,11 @@ const proyectos = [
             <p class="eyebrow">{p.stack}</p>
             <h2>{p.name}</h2>
             <p>{p.description}</p>
-            <p><span class="todo">{p.todo}</span></p>
-            {p.url ? (
+            <p class="tech">{p.tech}</p>
+            {p.url && (
               <a class="btn btn-secondary" href={p.url} target="_blank" rel="noopener">
                 {t.projects.viewOnGithub} <span class="visually-hidden">{t.a11y.externalLink}</span>
               </a>
-            ) : (
-              <span class="todo">{t.projects.linkPending}</span>
             )}
           </li>
         ))
@@ -47,4 +45,5 @@ const proyectos = [
   @media (min-width: 48rem) { .grid { grid-template-columns: repeat(2, 1fr); } }
   .project { border-top: 3px solid var(--color-accent-2); }
   .project h2 { font-size: 1.35rem; }
+  .tech { color: var(--color-text-muted); font-size: 0.95rem; }
 </style>

@@ -218,7 +218,7 @@ try {
     `title: ${q(titulo ?? 'TODO: título')}`,
     `description: ${q('TODO: descripción de 1 o 2 líneas (máx. 220 caracteres)')}`,
     `pubDate: ${hoy}`,
-    `category: "blue-team" # TODO: blue-team | casos-reales | que-hacer-si | ia-seguridad | tesis`,
+    `category: "seguridad-defensiva" # TODO: seguridad-defensiva | grc | casos-reales | que-hacer-si | ia-seguridad | tesis`,
     `tags: [] # TODO`,
     `nivel: "basico" # TODO: basico | intermedio`,
     `publico: ["personas"] # TODO: personas | empresas | tecnicos`,

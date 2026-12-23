@@ -4,9 +4,9 @@ export const SITE = {
   shortName: 'Eros Baccigalupi',
   linkedin: 'https://www.linkedin.com/in/eros-santino-baccigalupi-y-d-antona-851671250/',
   github: 'https://github.com/erosbaccii',
-  // TODO: links a los repositorios de cada proyecto
+  // Links a los repositorios de cada proyecto (null = no se muestra el botón)
   projects: {
     windowsAuditor: null as string | null,
-    tprm: null as string | null,
+    riskAssessment: null as string | null,
   },
 } as const;
